@@ -3,7 +3,7 @@ I build Android apps and websites — learning by building real projects, one at
 🛠️ What I work with
 Mobile: Kotlin, Android
 Backend: C# .Net, PHP, MySQL
-Frontend: HTML5, CSS3, JavaScript , , Nodejs
+Frontend: HTML5, CSS3, JavaScript, Nodejs
 Tools: Git, GitHub, VS Code, Android Studio, XAMPP
 📂 My Projects
 Project
