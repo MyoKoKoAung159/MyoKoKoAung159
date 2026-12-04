@@ -7,7 +7,7 @@ C# .NET backend developer — building Android apps and websites, learning by bu
 - **Backend:** C# .NET, PHP, MySQL
 - **Mobile:** Kotlin, Android
 - **Frontend:** HTML5, CSS3, JavaScript, TypeScript (Node.js)
-- **Tools:** Git, GitHub, VS Code, Android Studio, XAMPP
+- **Tools:** Git, GitHub, VS Code, Android Studio, XAMPP or Herd
 
 ## 🤖 AI in my workflow
 
