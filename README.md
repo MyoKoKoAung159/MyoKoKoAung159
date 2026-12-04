@@ -1,10 +1,12 @@
 Hi, I'm Myo Ko Ko Aung 👋
-I build Android apps and websites — learning by building real projects, one at a time.
+C# .NET backend developer — building Android apps and websites, learning by building real projects.
 🛠️ What I work with
+Backend: C# .NET, PHP, MySQL
 Mobile: Kotlin, Android
-Backend: C# .Net, PHP, MySQL
-Frontend: HTML5, CSS3, JavaScript, Nodejs
+Frontend: HTML5, CSS3, JavaScript, Node.js
 Tools: Git, GitHub, VS Code, Android Studio, XAMPP
+🤖 AI in my workflow
+I use AI tools in my daily development — to learn faster, debug problems, review code, and write boilerplate — so I can spend more time on the real logic and design.
 📂 My Projects
 Project
 What it is
@@ -22,7 +24,8 @@ Standing-Desk-E-commerce-Web
 Frontend-only standing desk shop — product pages, basket with localStorage
 HTML, CSS, JavaScript
 🌱 Currently
-Building projects to strengthen my Android and web development skills
+Working as a C# .NET backend developer
+Building projects to strengthen my backend and full-stack skills
 Open to learning new tools and frameworks
 📫 Find me
 GitHub: @MyoKoKoAung159
