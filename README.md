@@ -1,13 +1,20 @@
 # Hi, I'm Myo Ko Ko Aung 👋
 
+**Backend Developer — C# | ASP.NET Core | REST API | MySQL**
+
+Backend Developer experienced in building RESTful APIs and database-driven applications using C#, ASP.NET Core, Entity Framework Core and MySQL. Interested in building scalable and maintainable backend systems.
+
 C# .NET backend developer — building Android apps and websites, learning by building real projects.
 
 ## 🛠️ What I work with
 
-- **Backend:** C# .NET, PHP, MySQL
+- **Backend:** C# .NET, ASP.NET Core, PHP, MySQL, SQL
+- **ORM:** Entity Framework Core, Dapper
+- **API:** REST API, JWT
 - **Mobile:** Kotlin, Android
 - **Frontend:** HTML5, CSS3, JavaScript, TypeScript (Node.js)
-- **Tools:** Git, GitHub, VS Code, Android Studio, XAMPP or Herd
+- **Tools:** Visual Studio, Git, GitHub, VS Code, Postman, Android Studio, IntelliJ IDEA, XAMPP or Herd
+- **Other:** LINQ, Dependency Injection
 
 ## 🤖 AI in my workflow
 
